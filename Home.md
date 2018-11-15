@@ -1,5 +1,5 @@
 # Design Goals
-This section contains some thoughts that lead the design of the Polaron.
+This section contains some thoughts that guide the ongoing design of the Polaron.
 ## Interaction
 * Don't program, perform.
 * Advanced features should not stand in the way of simple features
