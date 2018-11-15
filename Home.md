@@ -6,15 +6,15 @@ This section contains some thoughts that lead the design of the Polaron.
 * Everything should work while the sequencer is running
 * Several changes should be queueable and then activated with precise timing (e.g muting several channels, changing patterns on several tracks). The player should feel as if he has more than two hands
 * Radical, surprising changes are fun. Jumping back to a previous state too.
-* Allow for easy variation
-* Having fun with an instrument is more about the workflow and interaction than the sound
+* Allow for easy variation / new combinations
+* Having fun with an instrument is more about the workflow and interaction, than the sound
 
 ## Sound
-* Think in bleeps, plonks, zaps and booms, not in snares, toms and drums.
+* Think in bleeps, bursts, plonks, zaps and booms, not in snares, shakers, toms and drums.
 * Try to stretch the definition of what a 'percussive' sound might be
 * Generally, instrument channels should fill the spectrum from the bottom channel ('low frequencies') to the top channel ('high frequencies')
 
-# Random Ideas:
+# Random Ideas for new features:
 
 * Rotate Pattens / Triggers / Locks
 * Randomize Patters / Generate Euclidean Rhythms
