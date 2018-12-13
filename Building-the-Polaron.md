@@ -68,7 +68,7 @@ After that, place the Teensy/Socket onto the BACK of the PCB. Make sure you posi
 
 ## 9. Potentiometers
 
-Last not least solder the two potentiometers. Thats it, we're done. Now is a good time to clean the PCB using a toothbrush (which you should use only for things like this afterwards..). Time for beer, party.
+Last not least solder the two potentiometers. Thats it, we're almost done. Now is a good time to clean the PCB using a toothbrush (which you should use only for things like this afterwards..). Then use the two small screws to attach the standoffs on the bottom of the PCB. Now go wild, have a beer, party and text your friends!
 
 ## TODO: What now: Function testing, trouble shooting and loading the sketch ##
 
