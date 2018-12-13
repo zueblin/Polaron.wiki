@@ -18,15 +18,14 @@ Lets do the LEDs first. Its generally a good idea to start with the flattest par
 
 My preferred way to solder these LEDs (and Surface Mount Devices, SMD, in general) is to only solder one connection at the beginning, then correct the position of the part if necessary, and then solder the rest of the connections:
 1. Place a small dot of solder onto one of the pads (i use the pad with the small 1mm line for this)
-1. Now place the part and press it down firmly
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot.jpg]]
+2. Now place the part and press it down firmly
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot-1.jpg]]
 1. Reheat the dot of solder and press the part down. The part is now in place. Correct the position if necessary but don't try not to overheat the LED
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot-2.jpg]]
 1. When your happy with the position, solder the rest of the three connections
 
-[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot.jpg]]
-[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot-1.jpg]]
-[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot-2.jpg]]
-
-Solder all LEDs like this (I do the circular LEDs first, then the others)
+Solder all LEDs like this (I do the circular LEDs first, then the others). With a total of 120 points to solder its easy to forget some points, so you might want to check all connections after finish soldering all LEDs.
 
 ## 3. SMD Capacitors
 Soldering these two buggers is a bit tricky, as they are small as hell and if you don't use pliers you might burn your fingers (thats part of the fun). I use the same technique as for the LEDs, i.e. apply a small dot of solder onto the pad first and then reheat it to 'glue' the part onto the PCB. Then solder all connections.
@@ -49,10 +48,10 @@ Soldering pushbuttons is rewarding and easy: Enjoy the nice click when you put t
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/push-buttons.jpg]]
 
 ## 6. Audio Plug
-Not much to write here, just apply enough solder, as this part might be physically stressed a bit, when plugging/unplugging audio cables later
+Not much to write here. Put the Audio-Plug in place, heat the pad and the plug connector then apply solder (don't save on solder here as this part might be physically stressed a bit, when plugging/unplugging audio cables)
 
 ## 7. Shift Registers
-Next are the shiftregisters, which are needed to read out the pushbutton presses. Make sure you solder them onto the bottom side of the PCB and not the top. Plus, the orientation needs to be correct, see picture (there is a small marker on one of the short sides of the chip, which needs to match the same marker on the part diagram on the PCB)
+Next are the shift registers, which are needed to read out the pushbutton state. Make sure you solder them onto the bottom side of the PCB and not the top. Plus, the orientation needs to be correct, see picture (there is a small marker on one of the short sides of the chip, which needs to match the same marker on the part diagram on the PCB)
 
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/shiftregisters.jpg]]
 
