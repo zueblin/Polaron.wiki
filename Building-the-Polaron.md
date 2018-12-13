@@ -25,7 +25,7 @@ My preferred way to solder these LEDs (and Surface Mount Devices, SMD, in genera
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot-2.jpg]]
 1. When your happy with the position, solder the remaining three connections of the LED
 
-Solder all LEDs like this (I do the circular LEDs first, then the others). With a total of 120 points to solder its easy to forget some points, so you might want to check all connections after finish soldering all LEDs.
+Solder all LEDs like this (I do the circular LEDs first, then the others). With a total of 120 points to solder its easy to forget some, so you might want to check all connections now.
 
 ## 3. SMD Capacitors
 Soldering these two buggers is a bit tricky, as they are small as hell and if you don't use pliers you might burn your fingers (thats part of the fun). I use the same technique as for the LEDs, i.e. apply a small dot of solder onto the pad first and then reheat it to 'glue' the part onto the PCB. Then solder all connections.
