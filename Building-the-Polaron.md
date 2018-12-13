@@ -1,7 +1,13 @@
 # Building the Polaron
 
 ## 1. Preparation
-Check that you have all parts. Optionally clean the PCB and visually check it for damages. Make sure you have a good, bright light, a soldering iron with a fine tip, solder (I use lead solder), diagonal cutters and optionally a toothbrush to clean flux from the PCB after soldering (don't use for your teeth after that).
+Check that you have all parts. Optionally clean the PCB and visually check it for damages. In addition the parts and the teensy you'll need:
+* Good, bright light
+* A soldering iron with a rather fine tip
+* Solder (I use lead solder)
+* Diagonal cutters
+* Optionally a toothbrush to clean residual flux from the PCB after soldering (don't use for your teeth after that).
+* Optionally two blocks of wood as a aid when soldering the resistors
 
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/parts.jpg]]
 
@@ -19,4 +25,51 @@ My preferred way to solder these LEDs (and Surface Mount Devices, SMD, in genera
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot.jpg]]
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot-1.jpg]]
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot-2.jpg]]
+
+Solder all LEDs like this (I do the circular LEDs first, then the others)
+
+## 3. SMD Capacitors
+Soldering these two buggers is a bit tricky, as they are small as hell and if you don't use pliers you might burn your fingers (thats part of the fun). I use the same technique as for the LEDs, i.e. apply a small dot of solder onto the pad first and then reheat it to 'glue' the part onto the PCB. Then solder all connections.
+
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/smd-cap.jpg]]
+
+## 4. Resistors
+Congrats, you've done the hard part, the rest is peanuts. Lets continue with the resistors. PRO TIP: Since we are extremely concerned with aesthetics, make sure to use the same orientation for all resistors (as you most certainly know the orientation of a resistor is irrelevant from an electrical point of view). If you thought you'd use the two blocks of wood to make some beats, your wrong. THIS is what you need them for:
+
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/resistors.jpg]] 
+
+1. Place all the resistors into the holes
+2. Solder: Normally, after sticking the resistors into their holes, you would turn the PCB upside down and solder the parts on the bottom side of the PCB. However i found that soldering them on the front side of the PCB has the advantage that the resistors are nicely held in place by our friend gravity (thanks for that) and in addition, since the bottom side stays fresh and clean when soldering like this, its easy to cleanly cut the remainder of the legs of at the bottom side afterwards (which is what you'll do after soldering all resistors).
+
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/resistors-1.jpg]]
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/resistors-cut.jpg]]
+
+## 5. Pushbuttons
+Soldering pushbuttons is rewarding and easy: Enjoy the nice click when you put them in place and solder all legs on the bottom side of the PCB
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/push-buttons.jpg]]
+
+## 6. Audio Plug
+Not much to write here, just apply enough solder, as this part might be physically stressed a bit, when pluging in/out headphones later
+
+## 7. Shift Registers
+Next are the shiftregisters, which are needed to read out the pushbutton presses. Make sure you solder them onto the bottom side of the PCB and not the top. Plus, the orientation needs to be correct, see picture (there is a small marker on one of the short sides of the chip, which needs to match the same marker on the part diagram on the PCB)
+
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/shiftregisters.jpg]]
+
+## 8. Teensy with IC Socket
+Its not easy to get a 48 pin chip into an IC Socket. It might need some force. I found that its easier to put the Teensy into the IC Socket, before soldering the Socket onto the PCB. For this, put the socket into the black isolation foam that comes with the teensy when you buy it and then press the teensy into the socket by carefully applying force from above.
+
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/teensy-socket.jpg]]
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/teensy-socket-done.jpg]]
+
+After that, place the Teensy/Socket onto the BACK of the PCB. Make sure you position it according to the parts diagram on the PCB (there is a marking for the USB Plug and one for the SD card slot as reference). Flip the PCB and solder two diagonally positioned legs of the IC Socket first (eg. the top left and bottom right leg). Before soldering all other connections, make sure that the IC Socket is completely flat on the surface of the PCB (this is very easy to correct, as long as you only have two soldered connections, but almost impossible after you soldered all connections)
+
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/socket-pcb-done.jpg]]
+
+## 9. Potentiometers
+
+Last not least solder the two potentiometers. Thats it, we're done. Now is a good time to clean the PCB using a toothbrush (which you should use only for things like this afterwards..). Time for beer, party.
+
+## TODO: What now: Function testing, trouble shooting and loading the sketch ##
+
 
