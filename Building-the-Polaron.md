@@ -19,11 +19,11 @@ Lets do the LEDs first. Its generally a good idea to start with the flattest par
 My preferred way to solder these LEDs (and Surface Mount Devices, SMD, in general) is to only solder one connection at the beginning, then correct the position of the part if necessary, and then solder the rest of the connections:
 1. Place a small dot of solder onto one of the pads (i use the pad with the small 1mm line for this)
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot.jpg]]
-2. Now place the part and press it down firmly
+1. Now place the part and press it down firmly
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot-1.jpg]]
-1. Reheat the dot of solder and press the part down. The part is now in place. Correct the position if necessary but don't try not to overheat the LED
+1. Reheat the dot of solder and press the part down. The part is now in place and should stay in position. Correct the position if necessary by reheating the solder, but be careful not to overheat the LED
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot-2.jpg]]
-1. When your happy with the position, solder the rest of the three connections
+1. When your happy with the position, solder the remaining three connections of the LED
 
 Solder all LEDs like this (I do the circular LEDs first, then the others). With a total of 120 points to solder its easy to forget some points, so you might want to check all connections after finish soldering all LEDs.
 
