@@ -49,7 +49,7 @@ Soldering pushbuttons is rewarding and easy: Enjoy the nice click when you put t
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/push-buttons.jpg]]
 
 ## 6. Audio Plug
-Not much to write here, just apply enough solder, as this part might be physically stressed a bit, when pluging in/out headphones later
+Not much to write here, just apply enough solder, as this part might be physically stressed a bit, when plugging/unplugging audio cables later
 
 ## 7. Shift Registers
 Next are the shiftregisters, which are needed to read out the pushbutton presses. Make sure you solder them onto the bottom side of the PCB and not the top. Plus, the orientation needs to be correct, see picture (there is a small marker on one of the short sides of the chip, which needs to match the same marker on the part diagram on the PCB)
