@@ -2,10 +2,10 @@
 
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/manual/Polaron-cheatsheet.svg]]
 
-This manual explains the main functionality of the polaron. If not written otherwise, it is assumed that you perform these functions **while the sequencer is running**.
+This manual explains the main functionality of the polaron. If not written otherwise, it is assumed that you perform these functions **while the sequencer is running**. Please note, that it is a work in progress and also that some functions might change with newer software releases.
 
 ### Start/Stop
-First thing you might want to do after powering up, is to start the sequencer. As soon as you press the "Start/Stop" button you should see step 1 to 16 lighting up in sequence. Press again to stop the sequencer. If you sync the polaron to usb-midi, starting/stop your host sequencer will also start/stop the polaron.
+First thing you might want to do after powering up, is to start the sequencer. As soon as you press the «Start/Stop» button you should see step 1 to 16 lighting up in sequence. Press again to stop the sequencer. If you sync the polaron to usb-midi, starting/stop your host sequencer will also start/stop the polaron.
 
 ### Setting triggers
 A trigger is an activated step. A step that will produce a sound when the sequencer passes it. 
@@ -13,15 +13,15 @@ A trigger is an activated step. A step that will produce a sound when the sequen
 * Press step 1 to 16 to activate/deactivate a triggers for the currently selected instrument track (switch tracks by pressing the track buttons). Activated steps are indicated by a white LED.
 
 ### Changing tempo
-* Press and hold the "Set Pattern Length" Button
-* Rotate Pot 1 to change the tempo
+* Press and hold the "Set Pattern Length" button
+* Rotate pot 1 to change the tempo
 
 (Note: I'm not super happy with this interaction, it might change in the future.)
 
 ### Rotate pattern
 To rotate a pattern clock/anti-clock wise
-* Press and hold the "Set Pattern Length" Button
-* Rotate Pot 2 to rotate the pattern
+* Press and hold the "Set Pattern Length" button
+* Rotate pot 2 to rotate the pattern
 
 ## Parameter Locks
 You have started the sequencer, programmed some triggers and now start to tweak the two knobs in great anticipation... and nothing happens. Is your polaron broken? Probably not. 
@@ -31,17 +31,19 @@ Each instrument track has (up to) six parameters that change the sound. How can 
 So how do you record parameter locks? In order to try out the following, it is recommended to create a simple pattern by setting some triggers on several tracks and running the sequencer.
 
 *  Press and hold "Parameter Locks" button
-*  Arm/disarm triggers for parameter recording 
+*  Arm triggers for parameter recording 
    * Arm all triggers of a track by pressing a track button. Armed steps turn from white to yellow (press again to disarm). 
    * Arm individual triggers of a track by pressing step buttons.
-*  Once you've finished arming steps, release the "Parameter Locks" button.
-*  Start recording parameters by rotating Pot 1 or 2. Armed triggers (yellow), will now record the value of the Pots when the sequencer passes them. You should hear sound changes now.
+*  Once you've finished arming steps you can release the "Parameter Locks" button.
+*  Start recording parameters by rotating pot 1 or 2. Armed triggers (yellow), will now record the value of the pots when the sequencer passes them. You should hear sound changes now.
 *  Switch between recording Parameter 1/2, 3/4, 5/6 by pressing "Switch Param Set" buttons.
 *  In order to leave parameter recording mode
    *  to disarm all steps from parameter recording and leave parameter lock mode, press the "Parameter Locks" button.
    *  if you need want to temporarily pause parameter recoding, press one of the "Switch Param Set" buttons.
 
-This probably sounds a bit complicated at first, but trust me, all the above steps can be done in a few seconds once you get the hang of it. And then it starts to be fun, because this recording system allows you to change values of just a single step, all steps of a track, all steps of all tracks or anything in between.
+This probably sounds a bit complicated at first and might need some practice. But believe me, all the above steps can be done in a few seconds once you get the hang of it. And then it starts to be fun, because this flexible recording system allows you to slightly adjust one parameter of just one single armed step or radically change the sound of the whole sequence by arming many or all steps/tracks at the same time.
+
+Pro tip: After recording little melodies with parameter locks, its fun to copy-paste some steps around: Just press and hold   a source step and press one or several destination steps to copy-paste locked values.
 
 ## Working with patterns
 Using patterns is a great way to add variation to a sequence. Create a first pattern that you like. Copy-paste it into another pattern slot. Change it. Copy-paste again. Switch back and forth, and so on.
