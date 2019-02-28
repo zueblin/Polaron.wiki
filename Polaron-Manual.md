@@ -2,6 +2,45 @@
 
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/manual/Polaron-cheatsheet.svg]]
 
+This manual explains the main functionality of the polaron. If not written otherwise, it is assumed that you perform these functions **while the sequencer is running**.
+
+### Start/Stop
+First thing you might want to after starting up is to start the sequencer. As soon as you press the "Start/Stop" button you should see step 1 to 16 lighting up in sequence.
+
+### Setting triggers
+A trigger is an activated step. A step that will produce/trigger a sound when the sequencer passes it. 
+
+* Press step 1 to 16 to activate/deactivate a trigger for the currently selected instrument track (switch tracks by pressing the track buttons). Activated steps are indicated by a white LED.
+
+### Changing tempo
+* Press and hold the "Set Pattern Length" Button
+* Rotate Pot 1 to change the tempo
+
+(Note: I'm not super happy with this interaction, it might change in the future.)
+
+### Rotate pattern
+To rotate a pattern clock/anti-clock wise
+* Press and hold the "Set Pattern Length" Button
+* Rotate Pot 2 to rotate the pattern
+
+## Parameter Locks
+You have started the sequencer, programmed some triggers and now start to tweak the two knobs in great anticipation... and nothing happens. Is your polaron broken? Probably not. 
+
+Each instrument track has (up to) six parameters that affect the sound. How can I change six parameters with only two knobs, you might ask? By switching between three parameter sets (see cheatsheet). The values of these six parameters are stored for each individual step in a pattern. When the sequencer passes a step that is active (i.e. trigger set), it recalls these six stored values and applies them to the sound engine. In other words each step of a single track can be programmed to sound totally different, by recording these six parameters.
+
+So how do you record parameter locks? In order to try out the following, it is recommended to create a simple pattern by setting some triggers on several tracks and running the sequencer.
+
+*  Press and hold "Parameter Locks" button
+*  Arm/disarm triggers for parameter recording 
+   * Arm all triggers of a track by pressing a track button. Armed steps turn from white to yellow (press again to disarm). 
+   * Arm individual triggers of a track for parameter recording by pressing individual triggers. 
+*  Once you've finished arming steps, release the "Parameter Locks" button.
+*  Start recording parameters by rotating Pot 1 or 2. Armed triggers (yellow), will now record the value of the Pots when the sequencer passes them. You should hear sound changes now.
+*  Switch between recording Parameter 1/2, 3/4, 5/6 by pressing "Switch Param Set" buttons.
+*  In order to leave parameter recording mode
+   *  to disarm all steps from parameter recording and leave parameter lock mode, press the "Parameter Locks" button.
+   *  if you need want to temporarily pause parameter recoding, press one of the "Switch Param Set" buttons.
+
 
 ## Working with patterns
 Using patterns is a great way to add variation to a sequence. Create a first pattern that you like. Copy-paste it into another pattern slot. Change it. Copy-paste again. Switch back and forth, and so on.
@@ -20,11 +59,14 @@ Of course you can build all patterns from the ground, but its usually more fun t
 
 To copy-paste a pattern:
 
-
-### Switching patterns
 * Press and hold the pattern button (the step that lights up in red indicates the currently running pattern of the selected track)
 * Press and hold step 1 to 16 to select the source pattern to copy
 * Press step 1 to 16 to paste the source pattern into a destination location (repeat to paste it into several destination locations)
+
+(Yes, this needs three fingers in total) 
+
+### Switching patterns
+
 
 Now you might want to switch to the destination pattern (see below) and create some variation by recording some parameter locks or by changing some triggers. 
 
