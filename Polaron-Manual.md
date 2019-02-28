@@ -4,7 +4,7 @@
 
 
 ## Working with patterns
-Using patterns is a great way to add variation to a sequence. Create a first pattern that you like. Copy-paste it onto a new pattern slot. Change it. Copy-paste again. Switch back and forth, and so on.
+Using patterns is a great way to add variation to a sequence. Create a first pattern that you like. Copy-paste it into another pattern slot. Change it. Copy-paste again. Switch back and forth, and so on.
 
 The pattern model used by the polaron is a bit different to many other machines: The polaron uses individual patterns per track, and not "global" patterns that store information regarding all tracks. What does that mean?
 
