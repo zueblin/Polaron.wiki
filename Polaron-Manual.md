@@ -33,7 +33,7 @@ So how do you record parameter locks? In order to try out the following, it is r
 *  Press and hold "Parameter Locks" button
 *  Arm/disarm triggers for parameter recording 
    * Arm all triggers of a track by pressing a track button. Armed steps turn from white to yellow (press again to disarm). 
-   * Arm individual triggers of a track for parameter recording by pressing individual triggers. 
+   * Arm individual triggers of a track by pressing step buttons.
 *  Once you've finished arming steps, release the "Parameter Locks" button.
 *  Start recording parameters by rotating Pot 1 or 2. Armed triggers (yellow), will now record the value of the Pots when the sequencer passes them. You should hear sound changes now.
 *  Switch between recording Parameter 1/2, 3/4, 5/6 by pressing "Switch Param Set" buttons.
