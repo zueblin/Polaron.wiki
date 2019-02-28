@@ -26,7 +26,7 @@ To rotate a pattern clock/anti-clock wise
 ## Parameter Locks
 You have started the sequencer, programmed some triggers and now start to tweak the two knobs in great anticipation... and nothing happens. Is your polaron broken? Probably not. 
 
-Each instrument track has (up to) six parameters that change the sound. How can I change six parameters with only two knobs, you might ask? By switching between three parameter sets (see cheatsheet). The values of these six parameters are stored for each individual step in a pattern. When the sequencer passes a trigger, it recalls these six stored values and applies them to the sound engine. This 'per-step-automation' is cool, because it allows a single instrument to sound very differnt on each step in a pattern.
+Each instrument track has (up to) six parameters that change the sound. How can I change six parameters with only two knobs, you might ask? By switching between three parameter sets (see cheatsheet). The values of these six parameters are stored for each individual step in a pattern. When the sequencer passes a trigger, it recalls these six stored values and applies them to the sound engine. This 'per-step-automation' is cool, because it allows a single instrument to sound very different throughout a single pattern.
 
 So how do you record parameter locks? In order to try out the following, it is recommended to create a simple pattern by setting some triggers on several tracks and running the sequencer.
 
@@ -41,6 +41,7 @@ So how do you record parameter locks? In order to try out the following, it is r
    *  to disarm all steps from parameter recording and leave parameter lock mode, press the "Parameter Locks" button.
    *  if you need want to temporarily pause parameter recoding, press one of the "Switch Param Set" buttons.
 
+This probably sounds a bit complicated at first, but trust me, all the above steps can be done in a few seconds once you get the hang of it. And then it starts to be fun, because this recording system allows you to change values of just a single step, all steps of a track, all steps of all tracks or anything in between.
 
 ## Working with patterns
 Using patterns is a great way to add variation to a sequence. Create a first pattern that you like. Copy-paste it into another pattern slot. Change it. Copy-paste again. Switch back and forth, and so on.
