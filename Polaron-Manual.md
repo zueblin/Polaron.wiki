@@ -5,12 +5,12 @@
 This manual explains the main functionality of the polaron. If not written otherwise, it is assumed that you perform these functions **while the sequencer is running**.
 
 ### Start/Stop
-First thing you might want to after starting up is to start the sequencer. As soon as you press the "Start/Stop" button you should see step 1 to 16 lighting up in sequence.
+First thing you might want to do after powering up, is to start the sequencer. As soon as you press the "Start/Stop" button you should see step 1 to 16 lighting up in sequence. Press again to stop the sequencer. If you sync the polaron to usb-midi, starting/stop your host sequencer will also start/stop the polaron.
 
 ### Setting triggers
-A trigger is an activated step. A step that will produce/trigger a sound when the sequencer passes it. 
+A trigger is an activated step. A step that will produce a sound when the sequencer passes it. 
 
-* Press step 1 to 16 to activate/deactivate a trigger for the currently selected instrument track (switch tracks by pressing the track buttons). Activated steps are indicated by a white LED.
+* Press step 1 to 16 to activate/deactivate a triggers for the currently selected instrument track (switch tracks by pressing the track buttons). Activated steps are indicated by a white LED.
 
 ### Changing tempo
 * Press and hold the "Set Pattern Length" Button
@@ -26,7 +26,7 @@ To rotate a pattern clock/anti-clock wise
 ## Parameter Locks
 You have started the sequencer, programmed some triggers and now start to tweak the two knobs in great anticipation... and nothing happens. Is your polaron broken? Probably not. 
 
-Each instrument track has (up to) six parameters that affect the sound. How can I change six parameters with only two knobs, you might ask? By switching between three parameter sets (see cheatsheet). The values of these six parameters are stored for each individual step in a pattern. When the sequencer passes a step that is active (i.e. trigger set), it recalls these six stored values and applies them to the sound engine. In other words each step of a single track can be programmed to sound totally different, by recording these six parameters.
+Each instrument track has (up to) six parameters that change the sound. How can I change six parameters with only two knobs, you might ask? By switching between three parameter sets (see cheatsheet). The values of these six parameters are stored for each individual step in a pattern. When the sequencer passes a step that is active (i.e. trigger set), it recalls these six stored values and applies them to the sound engine. In other words each step of a single track can be programmed to sound totally different, by recording these six parameters.
 
 So how do you record parameter locks? In order to try out the following, it is recommended to create a simple pattern by setting some triggers on several tracks and running the sequencer.
 
