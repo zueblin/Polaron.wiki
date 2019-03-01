@@ -90,6 +90,10 @@ To **switch only a selected number of tracks** to a new pattern:
 * Choose the destination pattern by pressing step 1 to 16
 * Release the pattern button
 
+Something not clear? Something missing? Please send me a mail, so that i can improve this manual. Thanks!
+
+
+
 
  
 
