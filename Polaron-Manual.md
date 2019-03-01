@@ -24,7 +24,7 @@ To rotate a pattern clock/anti-clock wise
 * Rotate pot 2 to rotate the pattern
 
 ### Change track volume/panorama
-* Press and hold the track button of the track to change
+* Press and hold a track button
 * Rotate pot 1 to change the overall track volume or pot 2 to pan the track from left to right
 
 ## Parameter Locks
