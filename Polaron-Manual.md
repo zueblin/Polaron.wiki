@@ -43,7 +43,7 @@ So how do you record parameter locks? In order to try out the following, it is r
 *  Switch between recording Parameter 1/2, 3/4, 5/6 by pressing "Switch Param Set" buttons.
 *  In order to leave parameter recording mode
    *  to disarm all steps from parameter recording and leave parameter lock mode, press the "Parameter Locks" button.
-   *  if you need want to temporarily pause parameter recoding, press one of the "Switch Param Set" buttons.
+   *  if you want to temporarily stop parameter recoding, press one of the "Switch Param Set" buttons (turning pot1/2 again will resume recording).
 
 This probably sounds a bit complicated at first and might need some practice. But believe me, all the above steps can be done in a few seconds once you get the hang of it. And then it starts to be fun, because this flexible recording system allows you to slightly adjust one parameter of just one single armed step or radically change the sound of the whole sequence by arming many or all steps/tracks at the same time.
 
