@@ -16,6 +16,8 @@ This section contains some thoughts that guide the ongoing design of the Polaron
 
 # Random Ideas for new features:
 
+## Software
+
 * Randomize Patters / Generate Euclidean Rhythms
 * Clock divider for specific Patterns
 * Conditional Triggers (1:1 / 1:2 / 1:4)
@@ -24,3 +26,8 @@ This section contains some thoughts that guide the ongoing design of the Polaron
 * Allow capturing the current state into new Patterns
 * Allow sending instrument channels into (global?) FX channels (sequenceable)
 * Record everything you do (mute/unmute/changing patterns) into a new pattern
+
+## Hardware
+
+* add volca style sync input/output
+* expose non-used teensy pins for easier experimentation with other sensors / inputs
