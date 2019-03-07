@@ -13,6 +13,7 @@ This section contains some thoughts that guide the ongoing design of the Polaron
 * Think in bleeps, bursts, plonks, zaps and booms, not in snares, shakers, toms and drums.
 * Try to stretch the definition of what a 'percussive' sound might be
 * Generally, instrument channels should fill the spectrum from the bottom channel ('low frequencies') to the top channel ('high frequencies')
+* Don't be generic, be characteristic (while still allowing a maxium of sonic/artistic freedom) 
 
 # Random Ideas for new features:
 
