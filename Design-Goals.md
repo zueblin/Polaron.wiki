@@ -26,8 +26,9 @@ This section contains some thoughts that guide the ongoing design of the Polaron
 * Allow capturing the current state into new Patterns
 * Allow sending instrument channels into (global?) FX channels (sequenceable)
 * Record everything you do (mute/unmute/changing patterns) into a new pattern
+* Add Swing
 
 ## Hardware
 
-* add volca style sync input/output
-* expose non-used teensy pins for easier experimentation with other sensors / inputs
+* Add volca style sync input/output
+* Expose non-used teensy pins for easier experimentation with other sensors / inputs
