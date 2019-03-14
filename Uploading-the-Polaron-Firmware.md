@@ -15,7 +15,7 @@ Extract the zip file.
 
 Inside the extracted folder there is a folder "Software" and inside this a folder "Polaron". This folder contains the Polaron firmware (files with endings like .ino, .h, .cpp files). This is the only folder you will need (the reason for this slightly complicated folder structure is, that the Arduino IDE has some conventions about naming Sketches and Sketch folders, i.e. a sketch named Polaron.ino needs to live inside a folder called Polaron).
 
-Copy the folder to your Arduino Sketchbook. Wondering where your Sketchbook folder is? Open the Arduino IDE and then the Preferences Window, the Sketchbook location defined there. On my Mac the Sketchbook location is
+Copy the Polaron folder to your Arduino Sketchbook. Wondering where your Sketchbook folder is? Open the Arduino IDE and then the Preferences Window, the Sketchbook location defined there. On my Mac the Sketchbook location is
 
 `/Users/tom/Documents/Arduino` 
 
