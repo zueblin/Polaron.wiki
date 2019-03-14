@@ -1,6 +1,6 @@
 # Uploading the Polaron firmware
 
-After building the Polaron, its time to upload the firmware to the teensy microcontroller
+After building the Polaron, its time to upload the firmware to the teensy microcontroller (in fact, you can do this before building the Polaron if you like, however verifying the build is going to be hard in that order)
 
 ## 1. Install Arduino IDE
 Download and install the free [Arduino IDE](https://www.arduino.cc/en/Main/Software). I currently use version 1.8.6, but newer versions will probably work just fine (note: i had trouble installing 1.8.8 on an older mac). Remember where you put the application (you'll need to point the teensyduino to it, in the next step). Open the Arduino IDE once to make sure the install worked.
