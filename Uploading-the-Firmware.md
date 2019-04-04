@@ -1,5 +1,3 @@
-# Uploading the Polaron firmware
-
 After building the Polaron, its time to upload the firmware to the teensy microcontroller (in fact, you can do this before building the Polaron if you like, however verifying the build is going to be hard in that order)
 
 ## 1. Install Arduino IDE
