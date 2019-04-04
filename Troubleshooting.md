@@ -1,4 +1,4 @@
-Have a problem with your Polaron? Here's some tips for finding and solving problems with your build (please help me to improve this page, as you encounter/solve problems others might have too). 
+Have a problem with your Polaron? Here's some tips for finding and solving problems with your build (please help me improve this page as you encounter/solve problems, others might have too). 
 
 * [LEDs not working](#some-leds-are-not-working)
 * [Buttons not working](#buttons-not-working)
