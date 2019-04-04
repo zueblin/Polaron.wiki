@@ -1,5 +1,3 @@
-# Building the Polaron
-
 ## 1. Preparation
 Check that you have all parts. Optionally clean the PCB and visually check it for damages. In addition to the parts and the teensy you'll need:
 * Good, bright light
