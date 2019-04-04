@@ -12,6 +12,8 @@ Check that you have all parts. Optionally clean the PCB and visually check it fo
 
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/parts.jpg]]
 
+If you've never soldered before, you shouldn't build the polaron as a first-time project. If you still want to, check [Adafruits Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering).
+
 ## 2. LEDs
 Lets do the LEDs first. Its generally a good idea to start with the flattest parts first and do the bigger parts later, so they don't get in the way. The LEDs are temperature sensitive, its recommended to not heat them up for more than a few seconds at a time. The orientation of the LEDs on the PCB is important, make sure you place it, so that the small triangle on the LED is in the same corner as the small (1mm) extra line of the part diagram on the PCB (top left corner in the image below).
 
