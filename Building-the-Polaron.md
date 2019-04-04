@@ -76,6 +76,6 @@ Last not least solder the two potentiometers. Thats it, we're almost done. Now i
 Well done! Now go wild, have a beer or two, party, share some images and text your friends!
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/done.jpg]]
 
-## TODO: What now: Function testing, trouble shooting and loading the sketch
-
+## 11. Uploading the firmware
+Now its time to [Upload the Polaron firmware](https://github.com/zueblin/Polaron/wiki/Uploading-the-Firmware) onto the teensy.
 
