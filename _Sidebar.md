@@ -9,4 +9,4 @@
  [Polaron Manual](Polaron-Manual)
 
 ## Other stuff
- [Polaron Design Goals](Design-Goals)	
+ [Design Goals](Design-Goals)	
