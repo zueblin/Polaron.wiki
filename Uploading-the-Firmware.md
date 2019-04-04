@@ -55,7 +55,10 @@ Connect the Polaron (Teensy) to your computer using a USB cable. Now press the s
 
 After uploading the firmware the teensy will reboot and now run with the Polaron firmware. When powering up, all LEDs on the Polaron should briefly light up in sequence (if you are familiar with Knight Rider, you know what i mean). 
 
-Verify your build by checking all buttons: Press each button and make sure that the corresponding LED shows some changes. If this works for some buttons, but not for others, try to re-solder the solder points of these buttons/LEDs.
+Verify your build by checking all buttons: Press each button and make sure that the corresponding LED shows some changes.
+
+Having problems? Check the [Troubleshooting](https://github.com/zueblin/Polaron/wiki/Troubleshooting) page.
+No problems? [Read the Manual](https://github.com/zueblin/Polaron/wiki/Polaron-Manual)
 
 
 
