@@ -6,7 +6,7 @@
  [Troubleshooting](Troubleshooting)	
 
 ## Playing the Polaron
- [Polaron Operation Manual](Polaron-Manual)
+ [Polaron Manual](Polaron-Manual)
 
 ## Other stuff
  [Polaron Design Goals](Design-Goals)	
