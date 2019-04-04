@@ -1,7 +1,6 @@
+This manual explains the main functionality of the polaron. If not written otherwise, it is assumed that you perform these operations **while the sequencer is running**. Please note that – as the polaron itself – this manual is a work in progress. And to get things out of the way before we start: The polaron doesn't store anything once you power it off, so either record stuff or just have fun while you jam.
 
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/manual/Polaron-cheatsheet.svg]]
-
-This manual explains the main functionality of the polaron. If not written otherwise, it is assumed that you perform these operations **while the sequencer is running**. Please note that – as the polaron itself – this manual is a work in progress. And to get things out of the way before we start: The polaron doesn't store anything once you power it off, so either record stuff or just have fun while you jam.
 
 ### Start/Stop
 First thing you might want to do after powering up, is to start the sequencer. As soon as you press the «Start/Stop» button you should see the step LEDs light up in sequence. Press again to stop the sequencer. If you sync the polaron to usb-midi, starting/stop your host sequencer will also start/stop the polaron.
