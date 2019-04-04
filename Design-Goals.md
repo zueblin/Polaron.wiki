@@ -1,4 +1,4 @@
-Being an interaction designer myself, i think its important to have a few guiding design principles and to make conscious design decisions when building stuff. And since this might be interesting for you too, this section contains some of my thoughts that guide the ongoing design of the Polaron.
+I think its important to have a few guiding design principles and to make conscious design decisions when building stuff. And since this might be interesting for you too, this section contains some of my thoughts that guide the ongoing design of the Polaron.
 
 ## Interaction
 * Don't program, perform.
