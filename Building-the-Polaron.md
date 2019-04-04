@@ -8,6 +8,7 @@ Check that you have all parts. Optionally clean the PCB and visually check it fo
 * Diagonal cutters
 * Optionally a toothbrush to clean residual flux from the PCB after soldering (don't use for your teeth after that).
 * Optionally two blocks of wood as a aid when soldering the resistors
+* A USB 5-pin Micro-B cable to connect the teensy to your Computer
 
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/parts.jpg]]
 
