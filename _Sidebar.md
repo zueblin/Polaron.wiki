@@ -1,4 +1,4 @@
-## Building instructions
+## Build instructions
  [Building the Polaron](Building-the-Polaron)	 
 
  [Uploading the Firmware](Uploading-the-Firmware)	
