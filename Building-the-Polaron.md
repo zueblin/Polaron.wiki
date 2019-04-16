@@ -22,7 +22,7 @@ My preferred way to solder these LEDs (and Surface Mount Devices, SMD, in genera
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot.jpg]]
 1. Now place the part and press it down firmly
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot-1.jpg]]
-1. Reheat the dot of solder and press the part down. The part is now in place and should stay in position. Correct the position if necessary by reheating the solder, but be careful not to overheat the LED
+1. Reheat the dot of solder and press the part down. The part is now in place and should stay in position. Correct the position if necessary by reheating the solder, but be careful not to overheat the LED. Make sure the LED is centered exactly with regards to the pads, if you use too much space on one side, it will be hard to solder on the other side.
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/assembly/led-dot-2.jpg]]
 1. When your happy with the position, solder the remaining three connections of the LED
 
