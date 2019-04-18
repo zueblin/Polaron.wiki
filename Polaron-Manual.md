@@ -26,7 +26,8 @@ To rotate a pattern clock/anti-clock wise
 * Rotate pot 1 to change the overall track volume or pot 2 to pan the track from left to right
 
 ## Parameter Locks
-You have started the sequencer, programmed some triggers and now start to tweak the two knobs in great anticipation... and nothing happens. Is your polaron broken? Probably not. 
+
+You have started the sequencer, programmed some triggers and now start to tweak the two knobs in great anticipation... and nothing happens. Is your polaron broken? Probably not. In order to change sounds, you'll need to record parameter locks. I made video explaining that: https://youtu.be/ZKRscCkvQ8I
 
 Each instrument track has (up to) six parameters that change the sound. How can I change six parameters with only two knobs, you might ask? By switching between three parameter sets (see cheatsheet). The values of these six parameters are stored for each individual step in a pattern. When the sequencer passes a trigger, it recalls these six stored values and applies them to the sound engine. This 'per-step-automation' is cool, because it allows a single instrument to sound very different throughout a single pattern.
 
