@@ -11,10 +11,9 @@ A trigger is an activated step. A step that will produce a sound when the sequen
 * Press step 1 to 16 to activate/deactivate triggers for the currently selected instrument track (switch tracks by pressing the track buttons). Activated steps are indicated by a white LED.
 
 ### Changing tempo
-* Press and hold the "Set Pattern Length" button
-* Rotate pot 1 to change the tempo
-
-(Note: I'm not super happy with this interaction, it might change in the future.)
+* Press and hold the "Set Pattern Length" and "Switch Pattern" buttons
+* Rotate pot 1 to change the tempo, or
+* Use track buttons to increment/decrement current tempo (top button increases the most, lowest button decreases the most)
 
 ### Rotate pattern
 To rotate a pattern clock/anti-clock wise
