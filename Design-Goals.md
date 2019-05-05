@@ -12,7 +12,6 @@ I think its important to have a few guiding design principles and to make consci
 ## Sound
 * Think in bleeps, bursts, plonks, zaps and booms, not in snares, shakers, toms and drums.
 * Try to stretch the definition of what a 'percussive' sound might be
-* Generally, instrument channels should fill the spectrum from the bottom channel ('low frequencies') to the top channel ('high frequencies')
 * Don't be generic, be characteristic (while still allowing a maximum of sonic/artistic freedom)
 * Don't try to be an 808/909 
 
@@ -29,6 +28,7 @@ I think its important to have a few guiding design principles and to make consci
 * Allow sending instrument channels into (global?) FX channels (sequenceable)
 * Record everything you do (mute/unmute/changing patterns) into a new pattern
 * Add Swing
+* Implement pattern save/recall (SD Card)
 
 ## Hardware
 
