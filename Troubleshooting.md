@@ -12,6 +12,8 @@ In debug mode
 * when turning the pots, the color of the LEDs change
 * when pressing track buttons, the corresponding sound is played (yes, use debug mode for a quick jam...)
 
+If some LEDs or buttons don't work, check the following sections on how to find and fix the problem. To leave debug mode, unpower the polaron and start it again.
+
 
 ## Some LEDs are not working
 
