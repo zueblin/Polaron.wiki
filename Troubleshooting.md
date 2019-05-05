@@ -1,7 +1,17 @@
-Have a problem with your Polaron? Here's some tips for finding and solving problems with your build (please help me improve this page as you encounter/solve problems, others might have too). 
-
+Have a problem with your Polaron? Here's some tips for finding and solving problems with your build (please help me improve this page as you encounter/solve problems, others might have too).
+ 
+* [Debug mode](#debug-mode)
 * [LEDs not working](#some-leds-are-not-working)
 * [Buttons not working](#buttons-not-working)
+
+## Debug mode
+The debug mode helps to check if all LEDs and buttons work correctly. To start the polaron in debug mode press and hold the top track button (the top most push button on the right side, right below pot2) while powering up the polaron. 
+In debug mode
+* all LEDs are turned on and should light up
+* when pressing any button, the corresponding LED is turned OFF
+* when turning the pots, the color of the LEDs change
+* when pressing track buttons, the corresponding sound is played (yes, use debug mode for a quick jam...)
+
 
 ## Some LEDs are not working
 
