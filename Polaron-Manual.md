@@ -14,6 +14,7 @@ A trigger is an activated step. A step that will produce a sound when the sequen
 * Press and hold the "Set Pattern Length" and "Switch Pattern" buttons
 * Rotate pot 1 to change the tempo, or
 * Use track buttons to increment/decrement current tempo (top button increases the most, lowest button decreases the most)
+* Rotate pot 2 to set swing amount (odd steps are slightly delayed)
 
 ### Rotate pattern
 To rotate a pattern clock/anti-clock wise
