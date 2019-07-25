@@ -5,6 +5,6 @@ Hi and welcome to the Polaron Wiki. Here you'll find information about building 
 
 [Building the Polaron](https://github.com/zueblin/Polaron/wiki/Building-the-Polaron)
 
-[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/Polaron.jpg]]
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/sideview.jpg]]
 
 
