@@ -7,4 +7,8 @@ Hi and welcome to the Polaron Wiki. Here you'll find information about building 
 
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/sideview.jpg]]
 
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/topview.jpg]]
+
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/bottomview.jpg]]
+
 
