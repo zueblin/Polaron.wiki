@@ -1,6 +1,6 @@
 This manual explains the main functionality of the polaron. If not written otherwise, it is assumed that you perform these operations **while the sequencer is running**. Please note that – as the polaron itself – this manual is a work in progress. And to get things out of the way before we start: The polaron doesn't store anything once you power it off, so either record stuff or just have fun while you jam.
 
-[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/manual/Polaron-cheatsheet.svg]]
+[[https://github.com/zueblin/Polaron/blob/master/Doc/Images/manual/Polaron-cheatsheet-rev1.4.svg]]
 
 ### Start/Stop
 First thing you might want to do after powering up, is to start the sequencer. As soon as you press the «Start/Stop» button you should see the step LEDs light up in sequence. Press again to stop the sequencer. If you sync the polaron to usb-midi, starting/stop your host sequencer will also start/stop the polaron.
@@ -11,10 +11,18 @@ A trigger is an activated step. A step that will produce a sound when the sequen
 * Press step 1 to 16 to activate/deactivate triggers for the currently selected instrument track (switch tracks by pressing the track buttons). Activated steps are indicated by a white LED.
 
 ### Changing tempo
-* Press and hold the "Set Pattern Length" and "Switch Pattern" buttons
+When using the polarons internal clock to drive the sequencer, the tempo can be changed as follows:
+* Press and hold the SHIFT button and the LENGTH button
 * Rotate pot 1 to change the tempo, or
 * Use track buttons to increment/decrement current tempo (top button increases the most, lowest button decreases the most)
 * Rotate pot 2 to set swing amount (odd steps are slightly delayed)
+
+### Using the trigger input ###
+In order to use the trigger input, the internal clock has to be deactivated by slowing down the tempo to the minimum:
+* Stop the sequencer
+* Press and hold the SHIFT button and the LENGTH button
+* Slow down the tempo to the minimum by turning pot1 fully anti-clock wise. The LED next to the PLAY button will stop to blink and turn from green to white, which indicates that the internal clock is now deactivated (do the opposite to activate it again)
+* Now press PLAY to arm the POLARON for incoming triggers. The sequencer will now advance one step, whenever it receives a trigger signal via the polarons trigger input (e.g from a eurorack modular synth). Use Start/Stop to hook into / by-pass the trigger stream.
 
 ### Rotate pattern
 To rotate a pattern clock/anti-clock wise
