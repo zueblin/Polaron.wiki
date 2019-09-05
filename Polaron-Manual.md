@@ -1,4 +1,4 @@
-This manual explains the main functionality of the polaron. If not written otherwise, it is assumed that you perform these operations **while the sequencer is running**. Please note that – as the polaron itself – this manual is a work in progress. And to get things out of the way before we start: The polaron doesn't store anything once you power it off, so either record stuff or just have fun while you jam.
+This manual explains the main functionality of the polaron. If not written otherwise, it is assumed that you perform these operations **while the sequencer is running**. Please note that – as the polaron itself – this manual is a work in progress. 
 
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/manual/Polaron-cheatsheet-rev1.4.svg]]
 
@@ -32,6 +32,13 @@ To rotate a pattern clock/anti-clock wise
 ### Change track volume/panorama
 * Press and hold a track button
 * Rotate pot 1 to change the overall track volume or pot 2 to pan the track from left to right
+
+### Load/Save projects to SD card
+To store/load projects, insert a FAT32 formatted Micro SD card into the SD Card Slot on the back of the polaron before powering it up. Loading and saving projects can only be done while the sequencer is stopped. 
+To load a project
+* Press and hold SHIFT-LOAD (PATTERN + SET1) and choose one of 16 projects to load by pressing step 1-16
+To save a project
+* Press and hold SHIFT-SAVE (PATTERN + SET2) and choose one of 16 project slots to save the project to
 
 ## Parameter Locks
 
