@@ -1,4 +1,4 @@
-This manual explains the main functionality of the polaron. If not written otherwise, it is assumed that you perform these operations **while the sequencer is running**. Please note that – as the polaron itself – this manual is a work in progress. 
+This manual explains the main functionality of the polaron. If not written otherwise, it is assumed that you perform these operations **while the sequencer is running**. Please note that – as the polaron itself – this manual is a work in progress.
 
 [[https://github.com/zueblin/Polaron/blob/master/Doc/Images/manual/Polaron-cheatsheet-rev1.4.svg]]
 
