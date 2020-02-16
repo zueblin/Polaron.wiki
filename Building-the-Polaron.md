@@ -1,5 +1,5 @@
 ## 1. Preparation
-Check that you have all parts. Optionally clean the PCB and visually check it for damages. In addition to the parts and the teensy you'll need:
+Check that you have all parts (See parts list on the main page). Check that you know the difference between the various SMD parts that look similar. Optionally clean the PCB and visually check it for damages. In addition to the parts and the teensy you'll need:
 * Good, bright light
 * A soldering iron with a rather fine tip
 * Solder (I use lead solder)
