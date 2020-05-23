@@ -29,9 +29,14 @@ To rotate a pattern clock/anti-clock wise
 * Press and hold the "Set Pattern Length" button
 * Rotate pot 2 to rotate the pattern
 
+### Auto-Mutate pattern
+When turned on, the auto-mutate feature will automatically activate/deactivate triggers on a track each time a track pattern loops.
+* Press and hold the "Set Pattern Length" button
+* Press the track button to toggle auto-mutate
+
 ### Change track volume/panorama
 * Press and hold a track button
-* Rotate pot 1 to change the overall track volume or pot 2 to pan the track from left to right
+* Rotate pot 1 to change the overall track volume or pot 2 to pan the track from left to right. When panned hard left/right the stereo output can be used as two separate mono outputs (e.g track one fully left and all other tracks fully right).
 
 ### Load/Save projects to SD card
 To store/load projects, insert a FAT32 formatted Micro SD card into the SD Card Slot on the back of the polaron before powering it up. Loading and saving projects can only be done while the sequencer is stopped. 
@@ -62,6 +67,18 @@ So how do you record parameter locks? In order to try out the following, it is r
 This probably sounds a bit complicated at first and might need some practice. But believe me, all the above steps can be done in a few seconds once you get the hang of it. And then it starts to be fun, because this flexible recording system allows you to slightly adjust one parameter of just one single armed step or radically change the sound of the whole sequence by arming many or all steps/tracks at the same time.
 
 Pro tip: After recording little melodies with parameter locks, its fun to copy-paste some steps around: Just press and hold   a source step and press one or several destination steps to copy-paste locked values.
+
+## Conditional triggers
+As of firmware version 1.2 it is now possible record trigger conditions for a step. Trigger conditions are a simple way add variation into short patterns by allowing you to define whether a trigger is active/deactivated during loop iteration 1,2,3 and 4 of a pattern. Trigger conditions are recorded in the same way parameter looks are recorded.
+
+*  Activate parameter look recording for the steps you want to change the trigger conditions for (armed steps are indicated by an orange light)
+*  Change to Set 3 (Set 3 LED is green), then and press Set 3 again (Set 3 LED is blue) to enter trigger conditions mode.
+*  Use the four upper trackbuttons to set the trigger condition for loop iteration 1,2,3,4 of a pattern (T6 = iteration 1, T5 = iteration 2, T4 = iteration 3, T3 = iteration 4). A white track LED indicates that a trigger will be played in a specific iteration, a blue LED indicates that it is inactive. 
+
+An example:
+* T6 is deactivated (blue), T5 and T4 is activated (white) and T3 is deactivated (blue). This means that a trigger with these settings will not play in the first iteration of the loop, will play in the second/third iteration of the loop, and will not play in the fourth iteration of the loop. After the fourth iteration of the loop, the whole thing repeats, i.e. starts again at the first iteration.
+
+Note: As with all parameter locks, changes are only picked up by armed steps, once the sequencer passes an armed step. So while changing trigger conditions make sure the step is actually passed by the sequencer before you deactivate parameter lock recording.
 
 ## Working with patterns
 Using patterns is a great way to add variation to a sequence. Create a first pattern that you like. Copy-paste it into another pattern slot. Change it. Copy-paste again. Switch back and forth, and so on.
