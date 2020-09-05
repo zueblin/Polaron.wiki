@@ -17,6 +17,11 @@ When using the polarons internal clock to drive the sequencer, the tempo can be 
 * Use track buttons to increment/decrement current tempo (top button increases the most, lowest button decreases the most)
 * Rotate pot 2 to set swing amount (odd steps are slightly delayed)
 
+### Midi
+The polaron can synchronize to incoming midi-clock via its micro-usb connector. Simply hook up the polaron to your computer and it will appear as a midi-device. Send midi-clock events to the polaron and it will start/stop and synchronize its tempo to your computer. 
+
+Other than that, the polaron does not react to incoming midi data (note-on / note-off, control-change, sysex events etc.). However there is experimental support in the polaron firmware to send out midi notes and control-change events, so you could use it as a hardware controller for your software drum-machine. Midi output is turned off by default. In order to activate it, you'll need to re-compile the firmware and activate the preprocessor directive SEND_MIDI_OUTPUT in the file Sequencer.h (and you can fine-tune the midi output in Sequencer.cpp)
+
 ### Using the trigger input ###
 In order to use the trigger input, the internal clock has to be deactivated by slowing down the tempo to the minimum:
 * Stop the sequencer
